@@ -13,7 +13,7 @@ const Imprint = () => {
             <section>
               <h2 className="text-2xl font-semibold mb-4">Angaben gemäß § 5 DDG</h2>
               <p className="mb-4">
-                <strong>DermaScan360 GmbH i.G.</strong>
+                <strong>DermaScan360 GmbH</strong>
                 <br />
                 Alarichstraße 53
                 <br />
