@@ -38,6 +38,15 @@ const Imprint = () => {
                   kontakt@dermascan360.de
                 </a>
               </p>
+              <p>
+                <strong>Registereintrag:</strong>
+                <br />
+                Eintragung im Handelsregister
+                <br />
+                Registergericht: Amtsgericht Köln
+                <br />
+                Registernummer: HRB 130504
+              </p>
             </section>
 
             <hr className="border-border" />
