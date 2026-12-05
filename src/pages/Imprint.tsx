@@ -26,7 +26,7 @@ const Imprint = () => {
                 <br />
                 Geschäftsführer: Sebastian Müller
               </p>
-              <p>
+              <p className="mb-4">
                 <strong>Kontakt:</strong>
                 <br />
                 Telefon:{" "}
