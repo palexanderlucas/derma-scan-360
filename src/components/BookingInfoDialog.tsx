@@ -9,13 +9,13 @@ import {
 
 const DIALOG_CONTENT: Record<BookingDialogId, { title: string; body: ReactNode }> = {
   bonn: {
-    title: "Bald auch in Bonn!",
+    title: "Ab 15.02.2027 auch in Bonn!",
     body: (
       <>
         <p>
-          Wir freuen uns, Sie voraussichtlich ab dem <strong>04.01.2027</strong> bei DermaScan360 in Bonn begrüßen zu dürfen.
+          Wir freuen uns, Sie voraussichtlich ab dem <strong>15.02.2027</strong> bei DermaScan360 in Bonn begrüßen zu dürfen.
         </p>
-        <p>Die Terminbuchung ist in Kürze möglich.</p>
+        <p>Termine können bereits online gebucht werden!</p>
       </>
     ),
   },
