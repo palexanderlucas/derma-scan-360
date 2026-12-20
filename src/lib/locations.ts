@@ -1,4 +1,3 @@
-import { BOOKING_DIALOG_BONN } from "@/lib/booking";
 import osnabrueckImage from "@/assets/dermascan360-hautkrebsscreening-praxis-osnabrueck.webp";
 import osnabrueckInteriorImage from "@/assets/dermascan360-hautkrebsscreening-praxis-innenansicht-empfang-osnabrueck.webp";
 import koelnImage from "@/assets/dermascan360-hautkrebsscreening-praxis-empfang-koeln.webp";
@@ -8,6 +7,7 @@ import bonnInteriorImage from "@/assets/dermascan360-hautkrebsscreening-praxis-e
 
 const osnabrueckBooking = "https://www.doctolib.de/gemeinschaftspraxis/osnabrueck/dermascan360/booking/patient-insurance-sector?specialityId=1289&telehealth=false&placeId=practice-728521&source=profile";
 const koelnBooking = "https://www.doctolib.de/gemeinschaftspraxis/osnabrueck/dermascan360/booking/patient-insurance-sector?specialityId=1289&telehealth=false&placeId=practice-879223&source=profile&speciality_ids%5B%5D=1289";
+const bonnBooking = "https://www.doctolib.de/gemeinschaftspraxis/osnabrueck/dermascan360/booking/patient-insurance-sector?specialityId=1289&telehealth=false&placeId=practice-879234&source=profile&speciality_ids%5B%5D=1289";
 
 export const locations = [
   {
@@ -57,7 +57,7 @@ export const locations = [
     isPracticePhoto: true,
     interiorImage: bonnInteriorImage,
     interiorImageAlt: "Eingang zum Wellbeing-Gebäude mit gelbem Portal und Praxistafel, in dem die DermaScan360 Praxis für Hautkrebsscreening in Bonn liegt",
-    bookingUrl: BOOKING_DIALOG_BONN,
+    bookingUrl: bonnBooking,
     welcomeDialog: "bonn",
     phone: "0541 93132180",
     mapQuery: "Reuterstraße 122, 53113 Bonn",

@@ -8,6 +8,6 @@
 - [x] Replace Köln illustrative city image with the supplied practice interior photos (hero: reception, anfahrt: entrance view).
 - [x] Add supplied Bonn entrance photo (Wellbeing building) to the Bonn anfahrt section.
 - [x] Add parking and station details for Köln and Bonn (Köln: public parking nearby, Suevenstraße/Messe-Deutz; Bonn: Tiefgarage, Straßburger Weg/Haus der Jugend/Museum König).
-- [ ] Add dedicated Bonn booking URL (waiting on supplied link; Köln link is live).
+- [x] Add dedicated Bonn booking URL to homepage card and all Bonn city-page booking buttons.
 - [x] Restructure imprint: GmbH i.G. (Köln) as legal entity, Osnabrück GbR as location section.
 - [x] Add email contact to the footer and a Kontakt block (email + phone) to each city page; phone identical at all locations for now, per-location number still to come.
